@@ -1,0 +1,170 @@
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 3rem 10fr 3rem;
+    grid-template-areas: "navbar navbar navbar"
+        "aside main main"
+        "pie pie pie";
+}
+
+.encabezado {
+    grid-area: navbar;
+    background: #0c447c;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navegacion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.sidebar li {
+    list-style: none;
+    display: grid;
+
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: black;
+    display: grid;
+    text-align: left;
+}
+
+.logotipo {
+    color: #e6f1fb;
+}
+
+.principal {
+    grid-area: main;
+    background: #e6f1fb;
+    padding: 1.5rem;
+    align-content: center;
+}
+
+.sidebar {
+    grid-area: aside;
+    min-height: 100vh;
+    background: #378add;
+    padding: 1.5rem;
+    border-left: 1px solid #185fa5;
+}
+
+.datos-analisis {
+    display: grid;
+    grid-template-columns: 1fr, 1fr;
+    grid-template-rows: 1fr, 1fr, 1fr;
+    grid-template-areas: "datos datos"
+                        "col col"
+                        "widget widget";
+    flex-wrap: wrap;
+}
+
+.colum1{
+    grid-area: colum1;
+}
+.colum2{
+    grid-area: colum2;
+}
+
+.datos {
+    grid-area: datos;
+}
+
+.subtitulo {
+    grid-area: subtitulo;
+}
+
+.sidebar h3 {
+    text-align: center;
+}
+
+.sidebar li {
+    margin: 20px;
+    text-align: center;
+}
+
+
+.pie {
+    grid-area: pie;
+    background: #042c53;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.widget {
+    grid-area: widget;
+    text-align: center;
+    border: 1px solid;
+    align-content: center;
+    height: 7rem;
+}
+
+.contenedor-tarjetas-resumen {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    flex: 1 1 150px;
+    height: 150px;
+    padding: 1rem;
+    border: 1px solid #85b7eb;
+    background: #b5d4f4;
+    border: #042c53 1px solid;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    grid-area: tarjeta;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@media(max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .contenedor {
+        grid-template-areas: "navbar navbar navbar"
+            "main main main"
+            "pie pie pie";
+    }
+
+    .contenedor-tarjetas-resumen {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .tarjeta {
+        text-align: center;
+        justify-content: center;
+        align-content: center;
+    }
+}
